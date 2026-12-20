@@ -29,5 +29,13 @@ to create it.  There is some material not covered in the presentation as well.
   convolution for feature detection in the MNIST data set.
 * [`pinns`](pinns/): illustrations of using PINNs to solve mathematical and
   physics problems.
+* [`flow-matching`](flow-matching/): illustration of Riemannian flow matching
+  on a sphere, comparing geometry-preserving and ordinary Euler integration.
+* [`gaussian-processes`](gaussian-processes/): Gaussian process regression
+  and experimental design with one or two controls, including learning
+  separate length scales for temperature and pressure.
+* [`reinforcement-learning`](reinforcement-learning/): learning to steer a
+  microswimmer and to choose settings for a scientific experiment with
+  multiple controls.
 * [`keras`](keras): illustration of using Keras for machine learning (legacy
   material).
